@@ -6,7 +6,7 @@ Implementar subida de archivos con presigned URL en AWS S3.
 ## 🛠️ Actividades realizadas
 - Creación del repositorio `archivacloud-p06` en GitHub.
 - Configuración del bucket S3: `archivacloud-p06-2026` en región `us-east-1`.
-- Creación de usuario IAM con permisos de acceso al bucket.
+- Creación de usuario IAM con  permisos de acceso al bucket.
 - Desarrollo del backend en Node.js con Express:
   - Endpoint `POST /api/upload/presigned-url` funcionando.
 - Prueba del endpoint con archivo `ejemplo.txt` → archivo subido correctamente al bucket.
